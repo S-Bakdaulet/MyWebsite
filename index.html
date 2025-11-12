@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Менің сайтым — Басты</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Менің сайтым</h1>
+    <nav>
+      <a href="index.html">Басты</a>
+      <a href="gallery.html">Галерея</a>
+      <a href="game.html">Ойын</a>
+      <a href="about.html">ақпараты</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Жаңалық/Анонс қосу</h2>
+      <form id="postForm">
+        <input id="postTitle" placeholder="Тақырып" required />
+        <textarea id="postBody" placeholder="Хабарламаны жаз..." rows="4" required></textarea>
+        <button type="submit">Қосу</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Жаңалықтар</h2>
+      <div id="postsContainer"></div>
+      <button id="clearPostsBtn" class="small">Барлығын өшіру</button>
+    </section>
+  </main>
+
+  <footer>
+    <small>© 2025 танысу</small>
+  </footer>
+
+  <script src="main.js"></script>
+  <script>
+    // index-ке арналған инициализация
+    initPosts();
+  </script>
+</body>
+</html>

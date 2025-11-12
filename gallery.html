@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Галерея</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Галерея</h1>
+    <nav>
+      <a href="index.html">Басты</a>
+      <a href="gallery.html">Галерея</a>
+      <a href="game.html">Ойын</a>
+      <a href="about.html">ақпараты</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Суретті жүктеу</h2>
+      <input id="imageInput" type="file" accept="image/*" multiple />
+      <p class="note">Жүктеген суреттер жергілікті браузерде (localStorage) сақталады — үлкен суреттер көп болса орын жетпеуі мүмкін.</p>
+    </section>
+
+    <section class="card">
+      <h2>Галерея</h2>
+      <div id="galleryGrid" class="grid"></div>
+      <button id="clearGallery" class="small">Галереяны тазалау</button>
+    </section>
+  </main>
+
+  <footer>
+    <small>© 2025 танысу</small>
+  </footer>
+
+  <script src="main.js"></script>
+  <script>initGallery();</script>
+</body>
+</html>
